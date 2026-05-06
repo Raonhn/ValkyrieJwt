@@ -1,0 +1,17 @@
+bin/
+obj/
+TestResults/
+coverage/
+artifacts/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+
+node_modules/
+npm-debug.log*
+.npmrc
+
+.vs/
+.vscode/
+!.vscode/extensions.json

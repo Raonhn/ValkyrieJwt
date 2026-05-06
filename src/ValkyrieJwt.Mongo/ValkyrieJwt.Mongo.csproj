@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ValkyrieJwt.Mongo</AssemblyName>
+    <RootNamespace>ValkyrieJwt.Mongo</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+    <PackageId>ValkyrieJwt.Mongo</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Authors>Nathan Ribeiro de Araujo Oliveira</Authors>
+    <Company>Raonhn</Company>
+    <Description>MongoDB persistence stores for ValkyrieJwt key rotation, refresh tokens, blacklist and audit events.</Description>
+    <PackageTags>jwt mongodb mongo authentication refresh-token key-rotation blacklist audit security</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Raonhn/ValkyrieJwt</RepositoryUrl>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageReleaseNotes>Security disclaimer: ValkyrieJwt.Mongo is provided as-is. Use is the responsibility and risk of the application owner; the library owner/author is not responsible for misuse, insecure configuration, operational failures, vulnerabilities, data loss, incidents or breaches created by how the library is used.</PackageReleaseNotes>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ValkyrieJwt\ValkyrieJwt.csproj" />
+    <PackageReference Include="MongoDB.Driver" Version="3.7.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

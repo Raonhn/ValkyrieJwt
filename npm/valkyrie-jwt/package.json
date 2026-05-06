@@ -1,0 +1,47 @@
+{
+  "name": "valkyrie-jwt",
+  "version": "0.1.0",
+  "description": "TypeScript/Node backend JWT runtime for ValkyrieJwt.",
+  "disclaimer": "ValkyrieJwt is provided as-is. Use is the responsibility and risk of the application owner; the package owner/author is not responsible for misuse, insecure configuration, operational failures, vulnerabilities, data loss, incidents or breaches created by how the package is used.",
+  "license": "MIT",
+  "author": "Nathan Ribeiro de Araujo Oliveira",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raonhn/ValkyrieJwt.git",
+    "directory": "npm/valkyrie-jwt"
+  },
+  "bugs": {
+    "url": "https://github.com/Raonhn/ValkyrieJwt/issues"
+  },
+  "homepage": "https://github.com/Raonhn/ValkyrieJwt#readme",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "jwt",
+    "node",
+    "typescript",
+    "fingerprint",
+    "refresh-token",
+    "key-rotation",
+    "rbac",
+    "multi-tenant",
+    "security",
+    "valkyrie"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.js",
+    "test:interop": "node --test test/interop.test.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

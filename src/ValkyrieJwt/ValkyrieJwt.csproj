@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ValkyrieJwt</AssemblyName>
+    <RootNamespace>ValkyrieJwt</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+    <PackageId>ValkyrieJwt</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Authors>Nathan Ribeiro de Araujo Oliveira</Authors>
+    <Company>Raonhn</Company>
+    <Description>JWT toolkit for issuing signed or encrypted tokens, rotating keys, refresh token rotation, blacklist, fingerprint binding, multi-tenant isolation, RBAC and audit trails.</Description>
+    <PackageTags>jwt jwe authentication refresh-token key-rotation blacklist fingerprint multi-tenant rbac audit security</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Raonhn/ValkyrieJwt</RepositoryUrl>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageReleaseNotes>Security disclaimer: ValkyrieJwt is provided as-is. Use is the responsibility and risk of the application owner; the library owner/author is not responsible for misuse, insecure configuration, operational failures, vulnerabilities, data loss, incidents or breaches created by how the library is used.</PackageReleaseNotes>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+</Project>
