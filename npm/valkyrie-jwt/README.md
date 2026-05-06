@@ -10,6 +10,11 @@ This package is for trusted backend code. Do not generate signed or encrypted JW
 
 ```bash
 npm install valkyrie-jwt
+```
+
+If you want to run the TypeScript examples in this README:
+
+```bash
 npm install -D typescript tsx @types/node
 ```
 
