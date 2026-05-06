@@ -74,7 +74,7 @@ jobs:
         working-directory: npm/valkyrie-jwt
 
       - name: Set npm package version
-        run: npm version "${{ steps.version.outputs.version }}" --no-git-tag-version
+        run: npm version "${{ steps.version.outputs.version }}" --no-git-tag-version --allow-same-version
         working-directory: npm/valkyrie-jwt
 
       - name: Publish npm
