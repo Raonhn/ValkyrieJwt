@@ -9,6 +9,7 @@ artifacts/
 *.snupkg
 
 node_modules/
+npm/valkyrie-jwt/dist/
 npm-debug.log*
 .npmrc
 

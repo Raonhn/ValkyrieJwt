@@ -53,10 +53,10 @@ jobs:
         run: dotnet restore ValkyrieJwt.sln
 
       - name: Test
-        run: dotnet test ValkyrieJwt.sln --configuration Release
+        run: dotnet test ValkyrieJwt.sln --configuration Release -m:1
 
       - name: Pack NuGet
-        run: dotnet pack ValkyrieJwt.sln --configuration Release --output artifacts /p:PackageVersion=${{ steps.version.outputs.version }}
+        run: dotnet pack ValkyrieJwt.sln --configuration Release --output artifacts /p:PackageVersion=${{ steps.version.outputs.version }} -m:1
 
       - name: Publish NuGet
         run: dotnet nuget push artifacts/*.nupkg --api-key "${{ secrets.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json --skip-duplicate

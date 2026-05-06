@@ -126,6 +126,11 @@ Create a Node backend/script and install the package:
 ```bash
 npm init -y
 npm install valkyrie-jwt
+```
+
+To run this example directly as TypeScript:
+
+```bash
 npm install -D typescript tsx @types/node
 ```
 

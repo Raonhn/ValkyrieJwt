@@ -17,7 +17,7 @@ const {
   createRedisStores,
   decodeToken,
   reservedClaims
-} = require('../index');
+} = require('..');
 
 test('createFingerprint uses SHA-256 base64url', () => {
   assert.equal(createFingerprint('device-cookie'), 'AtR058GHuPG7NWNegw4ocLOJ10rJMviH1Xw3p98fR5k');

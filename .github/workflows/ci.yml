@@ -27,13 +27,13 @@ jobs:
         run: dotnet restore ValkyrieJwt.sln
 
       - name: Build
-        run: dotnet build ValkyrieJwt.sln --configuration Release --no-restore
+        run: dotnet build ValkyrieJwt.sln --configuration Release --no-restore -m:1
 
       - name: Test
-        run: dotnet test ValkyrieJwt.sln --configuration Release --no-build --collect:"XPlat Code Coverage"
+        run: dotnet test ValkyrieJwt.sln --configuration Release --no-build --collect:"XPlat Code Coverage" -m:1
 
       - name: Pack
-        run: dotnet pack ValkyrieJwt.sln --configuration Release --no-build --output artifacts
+        run: dotnet pack ValkyrieJwt.sln --configuration Release --no-build --output artifacts -m:1
 
       - name: Upload NuGet artifact
         uses: actions/upload-artifact@v4

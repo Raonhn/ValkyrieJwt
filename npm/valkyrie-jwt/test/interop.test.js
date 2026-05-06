@@ -10,7 +10,7 @@ const {
   ValkyrieJwtBody,
   ValkyrieJwtService,
   createMemoryStores
-} = require('../index');
+} = require('..');
 
 const interopProject = path.resolve(__dirname, '../../../tests/ValkyrieJwtInterop/ValkyrieJwtInterop.csproj');
 const issuer = 'interop-issuer';

@@ -14,11 +14,17 @@
     "url": "https://github.com/Raonhn/ValkyrieJwt/issues"
   },
   "homepage": "https://github.com/Raonhn/ValkyrieJwt#readme",
-  "main": "index.js",
-  "types": "index.d.ts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
   "files": [
-    "index.js",
-    "index.d.ts",
+    "dist",
     "README.md",
     "LICENSE"
   ],
@@ -38,8 +44,14 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node --test test/index.test.js",
-    "test:interop": "node --test test/interop.test.js"
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/index.test.js",
+    "test:interop": "npm run build && node --test test/interop.test.js",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
   },
   "publishConfig": {
     "access": "public"
